@@ -1,0 +1,32 @@
+[build-system]
+requires = ["flit_core >=3.2,<4"]
+build-backend = "flit_core.buildapi"
+
+[project]
+name = "hr_analytics_attrition_performance"
+version = "0.0.1"
+description = "Create HR Analysis for attrition prediction"
+authors = [
+  { name = "Daafiq Dahdal Rabbani" },
+]
+
+readme = "README.md"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    
+]
+requires-python = "~=3.10.0"
+
+
+[tool.ruff]
+line-length = 99
+src = ["hr_analytics_attrition_performance"]
+include = ["pyproject.toml", "hr_analytics_attrition_performance/**/*.py"]
+
+[tool.ruff.lint]
+extend-select = ["I"]  # Add import sorting
+
+[tool.ruff.lint.isort]
+known-first-party = ["hr_analytics_attrition_performance"]
+force-sort-within-sections = true
+
